@@ -1,0 +1,9 @@
+#!name=Locket-Trandungvuong2009
+#!desc=Renamed module
+#!author=Vuongtran209
+
+[Script]
+revenuecat = type=http-response, pattern=^https:\/\/api\.example\.com\/test$, script-path=https://example.com/test.js, requires-body=true
+
+[MITM]
+hostname = %APPEND% api.example.com
